@@ -1,7 +1,8 @@
 # v0.0.0.2
-changed the way to extract information out the driver (should be more precise)
-detects if fglrx is installed or not. program stops if its not.
-shows your GPU information (what model it is)
+* changed the way to extract information out the driver (should be more precise)
+* detects if fglrx is installed or not. program stops if its not.
+* shows your GPU information (what model it is)
+
 ***
 
 # v0.0.1
