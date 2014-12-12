@@ -1,10 +1,15 @@
-# v0.0.0.3
+# v0.0.4
+* feature added: checks your fglrx version
+
+***
+
+# v0.0.3
 * basic menu added
 * new feature: change speed manually of the fan
 
 ***
 
-# v0.0.0.2
+# v0.0.2
 * changed the way to extract information out the driver (should be more precise)
 * detects if fglrx is installed or not. program stops if its not.
 * shows your GPU information (what model it is)
