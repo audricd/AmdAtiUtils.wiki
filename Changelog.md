@@ -1,3 +1,10 @@
+# v0.0.5
+* Bug 1 https://github.com/audricd/AmdAtiUtils/issues/1 Fixed
+* A lot of code cleaning
+* Credits to JoelMon (https://github.com/JoelMon) who helped me a lot for this release!
+
+***
+
 # v0.0.4
 * feature added: checks your fglrx version
 
