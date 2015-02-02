@@ -1,3 +1,8 @@
+#v0.1.1
+*https://github.com/audricd/AmdAtiUtils/issues/13 fixed
+
+***
+
 # v0.1.0
 * basic multi gpu support
 * added a feature to check the fan speed (without setting a new one)
