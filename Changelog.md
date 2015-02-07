@@ -1,3 +1,8 @@
+#v0.1.2
+https://github.com/audricd/AmdAtiUtils/issues/14 feature added
+
+***
+
 #v0.1.1
 *https://github.com/audricd/AmdAtiUtils/issues/13 fixed
 
